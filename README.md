@@ -39,6 +39,6 @@
 | Repository | Purpose |
 |---|---|
 | [olddeb-build](https://github.com/qqqqr250/olddeb-build) | live-build configuration, chroot hooks and build scripts behind the ISOs |
-| [olddeb-verification](https://github.com/qqqqr250/olddeb-verification) | QEMU boot, disk, persistence and Ventoy evidence for v12 |
+| [olddeb-verification](https://github.com/qqqqr250/olddeb-verification) | QEMU boot, disk, persistence, desktop and Ventoy evidence for v12.1 |
 
 <sub>OldDeb is released under the [MIT License](https://opensource.org/licenses/MIT). Debian 12 LTS support ends June 2028.</sub>
