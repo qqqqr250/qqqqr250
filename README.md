@@ -27,7 +27,8 @@
       <h3><a href="https://github.com/qqqqr250/deshell">deshell</a></h3>
       <p><b>Panel, launcher, notifications and tray for any X11 WM.</b></p>
       <p>Python 3 + GTK3, one-command install, no sudo. A small desktop shell
-      for minimal window managers that would otherwise have nothing.</p>
+      for minimal window managers that would otherwise have nothing — and the
+      desktop you get from <code>startx</code> in OldDeb.</p>
       <p><code>Python</code> · <code>MIT</code> · <a href="https://github.com/qqqqr250/deshell">repository</a></p>
     </td>
   </tr>
