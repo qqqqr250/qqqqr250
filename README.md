@@ -17,11 +17,11 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/qqqqr250/olddeb">OldDeb</a></h3>
-      <p><b>Debian 12 CLI-only live system for old PCs.</b></p>
+      <p><b>Debian 12 CLI-first live system for old PCs, with an optional desktop.</b></p>
       <p>BIOS ISO with installer and persistence, raw disk images and rootfs
       tarballs for i386 and amd64. Debian bookworm, kernel 6.1, dhcpcd,
       zram and earlyoom for low-RAM machines.</p>
-      <p><code>Shell</code> · <code>MIT</code> · <a href="https://github.com/qqqqr250/olddeb/releases/latest">v12 release</a></p>
+      <p><code>Shell</code> · <code>MIT</code> · <a href="https://github.com/qqqqr250/olddeb/releases/latest">v12.1 release</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/qqqqr250/deshell">deshell</a></h3>
