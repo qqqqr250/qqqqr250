@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://qqqqr250.github.io/moth-os/"><b>Website</b></a> ·
+  <a href="[https://qqqqr250.github.io/moth-os/](http://moth.nl0.net/)"><b>Website</b></a> ·
   <a href="https://github.com/qqqqr250/moth-os/releases/latest">Download</a> ·
   <a href="https://github.com/qqqqr250/moth-os">Source</a> ·
   <a href="https://github.com/qqqqr250/moth-os/discussions">Discussions</a>
